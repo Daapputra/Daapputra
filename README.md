@@ -33,6 +33,6 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Daapputra&show_icons=true&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=292929" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daapputra&layout=compact&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&border_color=292929" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Daapputra&theme=dark&background=0a0a0a&border=292929&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&dates=a3a3a3&sideLabels=cccccc" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Daapputra&theme=github_dark" height="165" />
 </p>
