@@ -1,9 +1,38 @@
-<!-- Banner Header Animasi (Tema Hitam Putih) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:262626&height=200&section=header&text=MUHAMMAD%20NUR%20DAFFA&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20//%20FULLSTACK%20DEVELOPER%20//%20MOBILE%20DEVELOPER&descAlignY=58&descSize=14&animation=fadeIn" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Muhammad Nur Daffa Bento Banner" />
 </p>
 
-<!-- Animasi Teks Mengetik (Typing SVG) -->
+<br/>
+
+### 🛠️ Tech Stack
+
+* **AI / ML:** 
+  ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
+  ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white)
+  ![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=white)
+  ![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=white)
+  ![Hugging Face](https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=white)
+
+* **Fullstack:** 
+  ![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white)
+  ![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
+  ![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=white)
+  ![NestJS](https://img.shields.io/badge/NestJS-111111?style=for-the-badge&logo=nestjs&logoColor=white)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white)
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white)
+
+* **Mobile:** 
+  ![Flutter](https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=white)
+  ![Dart](https://img.shields.io/badge/Dart-111111?style=for-the-badge&logo=dart&logoColor=white)
+  ![React Native](https://img.shields.io/badge/React_Native-111111?style=for-the-badge&logo=react&logoColor=white)
+  ![Firebase](https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=111111&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Nur+Daffa;AI+Engineer+%7C+Fullstack+Developer+%7C+Mobile+Developer;Building+Intelligent+Systems+%26+Cross-Platform+Apps" alt="Typing SVG" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Daapputra&show_icons=true&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=292929" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daapputra&layout=compact&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&border_color=292929" height="165" />
 </p>
