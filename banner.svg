@@ -8,11 +8,11 @@
     .val { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 15px; font-weight: 700; fill: #ffffff; }
     .pill { font-family: monospace; font-size: 11px; fill: #e5e5e5; }
     
-    .bar1 { animation: eq 1.1s ease-in-out infinite alternate; transform-origin: bottom; }
-    .bar2 { animation: eq 0.8s ease-in-out infinite alternate 0.2s; transform-origin: bottom; }
-    .bar3 { animation: eq 1.3s ease-in-out infinite alternate 0.4s; transform-origin: bottom; }
-    .bar4 { animation: eq 0.9s ease-in-out infinite alternate 0.1s; transform-origin: bottom; }
-    .bar5 { animation: eq 1.2s ease-in-out infinite alternate 0.3s; transform-origin: bottom; }
+    .bar1 { animation: eq 1.1s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+    .bar2 { animation: eq 0.8s ease-in-out infinite alternate 0.2s; transform-box: fill-box; transform-origin: bottom; }
+    .bar3 { animation: eq 1.3s ease-in-out infinite alternate 0.4s; transform-box: fill-box; transform-origin: bottom; }
+    .bar4 { animation: eq 0.9s ease-in-out infinite alternate 0.1s; transform-box: fill-box; transform-origin: bottom; }
+    .bar5 { animation: eq 1.2s ease-in-out infinite alternate 0.3s; transform-box: fill-box; transform-origin: bottom; }
     .pulse { animation: pulseAnim 2.5s infinite; }
 
     @keyframes eq {
