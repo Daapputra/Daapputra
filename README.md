@@ -9,11 +9,3 @@
 </p>
 
 ---
-
-### 💻 Terminal Profile
-```bash
-~$ neofetch --user daapputra
-◈ AI Engineer      ▸ PyTorch, TensorFlow, LLMs, NLP, Computer Vision
-◈ Fullstack Dev    ▸ Next.js, Node.js, TypeScript, PostgreSQL, Docker
-◈ Mobile Dev       ▸ Flutter, React Native, Kotlin, Swift, iOS/Android
-◈ Current Project  ▸ Building AI-integrated mobile & web platforms
