@@ -1,38 +1,67 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Muhammad Nur Daffa Bento Banner" />
-</p>
+<svg width="850" height="320" viewBox="0 0 850 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0a0a0a; }
+    .box { fill: #121212; stroke: #292929; stroke-width: 1.5; }
+    .title { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 32px; font-weight: 800; fill: #ffffff; letter-spacing: -0.5px; }
+    .sub { font-family: monospace; font-size: 12px; fill: #a3a3a3; }
+    .label { font-family: monospace; font-size: 11px; fill: #737373; letter-spacing: 1px; }
+    .val { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .pill { font-family: monospace; font-size: 11px; fill: #e5e5e5; }
+    
+    .bar1 { animation: eq 1.1s ease-in-out infinite alternate; transform-origin: bottom; }
+    .bar2 { animation: eq 0.8s ease-in-out infinite alternate 0.2s; transform-origin: bottom; }
+    .bar3 { animation: eq 1.3s ease-in-out infinite alternate 0.4s; transform-origin: bottom; }
+    .bar4 { animation: eq 0.9s ease-in-out infinite alternate 0.1s; transform-origin: bottom; }
+    .bar5 { animation: eq 1.2s ease-in-out infinite alternate 0.3s; transform-origin: bottom; }
+    .pulse { animation: pulseAnim 2.5s infinite; }
 
-<br/>
+    @keyframes eq {
+      0% { transform: scaleY(0.25); }
+      100% { transform: scaleY(1); }
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.3; r: 2.5; }
+    }
+  </style>
 
-### 🛠️ Tech Stack
+  <rect width="850" height="320" rx="16" class="bg" />
 
-* **AI / ML:** 
-  ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-  ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white)
-  ![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=white)
-  ![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=white)
-  ![Hugging Face](https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=white)
+  
+  <rect x="20" y="20" width="510" height="165" rx="12" class="box" />
+  <circle cx="44" cy="44" r="4" fill="#ffffff" class="pulse" />
+  <text x="58" y="48" class="label">SYSTEM ONLINE // BANDUNG, ID</text>
+  <text x="40" y="102" class="title">Muhammad Nur Daffa</text>
+  <text x="40" y="130" class="sub">AI Engineer  •  Fullstack Developer  •  Mobile Developer</text>
+  <text x="40" y="160" class="label">INFORMATICS UNDERGRADUATE // BUILDING SCALABLE INTELLIGENCE</text>
 
-* **Fullstack:** 
-  ![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white)
-  ![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=white)
-  ![NestJS](https://img.shields.io/badge/NestJS-111111?style=for-the-badge&logo=nestjs&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white)
+  
+  <rect x="545" y="20" width="285" height="165" rx="12" class="box" />
+  <text x="565" y="48" class="label">NEURAL ENGINE</text>
+  <g transform="translate(625, 65)">
+    <rect x="0" y="10" width="12" height="65" rx="6" fill="#ffffff" class="bar1" />
+    <rect x="24" y="0" width="12" height="75" rx="6" fill="#a3a3a3" class="bar2" />
+    <rect x="48" y="15" width="12" height="60" rx="6" fill="#ffffff" class="bar3" />
+    <rect x="72" y="5" width="12" height="70" rx="6" fill="#737373" class="bar4" />
+    <rect x="96" y="12" width="12" height="63" rx="6" fill="#ffffff" class="bar5" />
+  </g>
+  <text x="687" y="165" text-anchor="middle" class="sub">LLMs • Vision • Predictive ML</text>
 
-* **Mobile:** 
-  ![Flutter](https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=white)
-  ![Dart](https://img.shields.io/badge/Dart-111111?style=for-the-badge&logo=dart&logoColor=white)
-  ![React Native](https://img.shields.io/badge/React_Native-111111?style=for-the-badge&logo=react&logoColor=white)
-  ![Firebase](https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=white)
+  
+  <rect x="20" y="200" width="260" height="100" rx="12" class="box" />
+  <text x="40" y="228" class="label">01 / WEB ARCHITECTURE</text>
+  <text x="40" y="255" class="val">Fullstack Development</text>
+  <text x="40" y="278" class="pill">Next.js • NestJS • PostgreSQL</text>
 
----
+  
+  <rect x="295" y="200" width="260" height="100" rx="12" class="box" />
+  <text x="315" y="228" class="label">02 / CROSS-PLATFORM</text>
+  <text x="315" y="255" class="val">Mobile Engineering</text>
+  <text x="315" y="278" class="pill">Flutter • Dart • iOS &amp; Android</text>
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Daapputra&show_icons=true&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=292929" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daapputra&layout=compact&bg_color=0a0a0a&title_color=ffffff&text_color=cccccc&border_color=292929" height="165" />
-</p>
+  
+  <rect x="570" y="200" width="260" height="100" rx="12" class="box" />
+  <text x="590" y="228" class="label">03 / CURRENT FOCUS</text>
+  <text x="590" y="255" class="val">AI-Powered Apps</text>
+  <text x="590" y="278" class="pill">github.com/Daapputra</text>
+</svg>
