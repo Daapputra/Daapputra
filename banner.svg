@@ -20,8 +20,8 @@
       100% { transform: scaleY(1); }
     }
     @keyframes pulseAnim {
-      0%, 100% { opacity: 1; r: 4; }
-      50% { opacity: 0.3; r: 2.5; }
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
     }
   </style>
 
