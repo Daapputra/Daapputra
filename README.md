@@ -36,4 +36,3 @@
   <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" height="175" />
   <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="175" />
 </p>
-
