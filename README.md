@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Muhammad Nur Daffa Bento Banner" />
+  <img src="./banner.svg" width="100%" alt="D A P Bento Banner" />
 </p>
 
 <br/>
